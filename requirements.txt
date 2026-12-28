@@ -1,0 +1,4 @@
+# Standard library handles CSV, math, JSON, and HTTP in core mode.
+# Optional packages for generating the diagram and loading .env smoothly:
+python-dotenv>=1.0.0
+requests>=2.31.0
