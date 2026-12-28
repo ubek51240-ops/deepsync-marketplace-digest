@@ -1,0 +1,262 @@
+{
+  "latest_date": "2026-12-27",
+  "dates": [
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27"
+  ],
+  "sku_count": 12,
+  "thresholds": {
+    "drr_threshold_pct": 15.0,
+    "stock_days_threshold": 7.0,
+    "orders_drop_pct": 30.0
+  },
+  "store_kpis": {
+    "orders": 177,
+    "revenue": 197000.0,
+    "ad_spend": 26040.0,
+    "drr_pct": 13.2
+  },
+  "signals_count": 8,
+  "signals": [
+    {
+      "severity": "critical",
+      "code": "DRR_HIGH",
+      "sku": "HOME-103",
+      "product_name": "Силиконовый коврик для выпечки",
+      "metric_label": "ДРР",
+      "metric_value": "31.0%",
+      "reason": "Расход на рекламу 3 900 ₽ при выручке 12 600 ₽ (порог 15%).",
+      "recommended_action": "Снизить ставки на 20–30%, отключить неконвертящие ключи и проверить цену/карточку."
+    },
+    {
+      "severity": "critical",
+      "code": "DRR_HIGH",
+      "sku": "HOME-106",
+      "product_name": "Вакуумные пакеты для одежды (6 шт)",
+      "metric_label": "ДРР",
+      "metric_value": "35.4%",
+      "reason": "Расход на рекламу 5 100 ₽ при выручке 14 400 ₽ (порог 15%).",
+      "recommended_action": "Снизить ставки на 20–30%, отключить неконвертящие ключи и проверить цену/карточку."
+    },
+    {
+      "severity": "critical",
+      "code": "ORDERS_DROP",
+      "sku": "HOME-104",
+      "product_name": "Сушилка для посуды складная",
+      "metric_label": "Заказы",
+      "metric_value": "9 (-58.1%)",
+      "reason": "Падение относительно среднего за пред. дни (21.5 зак./день → 9).",
+      "recommended_action": "Проверить позицию в выдаче, цену конкурентов, отзывы за последние 48 ч и остатки по складам."
+    },
+    {
+      "severity": "critical",
+      "code": "ORDERS_DROP",
+      "sku": "HOME-110",
+      "product_name": "Корзина для белья складная",
+      "metric_label": "Заказы",
+      "metric_value": "7 (-54.8%)",
+      "reason": "Падение относительно среднего за пред. дни (15.5 зак./день → 7).",
+      "recommended_action": "Проверить позицию в выдаче, цену конкурентов, отзывы за последние 48 ч и остатки по складам."
+    },
+    {
+      "severity": "critical",
+      "code": "STOCKOUT_RISK",
+      "sku": "HOME-102",
+      "product_name": "Набор контейнеров для хранения (5 шт)",
+      "metric_label": "Остаток",
+      "metric_value": "40 шт (~1.6 дн.)",
+      "reason": "При среднем темпе 25.0 зак./день товар закончится меньше чем через 7 дн.",
+      "recommended_action": "Срочно оформить поставку/отгрузку и при риске обнуления временно поднять цену или снизить рекламу."
+    },
+    {
+      "severity": "critical",
+      "code": "STOCKOUT_RISK",
+      "sku": "HOME-107",
+      "product_name": "Диспенсер для жидкого мыла",
+      "metric_label": "Остаток",
+      "metric_value": "13 шт (~0.9 дн.)",
+      "reason": "При среднем темпе 14.3 зак./день товар закончится меньше чем через 7 дн.",
+      "recommended_action": "Срочно оформить поставку/отгрузку и при риске обнуления временно поднять цену или снизить рекламу."
+    },
+    {
+      "severity": "warning",
+      "code": "DRR_HIGH",
+      "sku": "HOME-112",
+      "product_name": "Крючки настенные самоклеящиеся (10 шт)",
+      "metric_label": "ДРР",
+      "metric_value": "21.7%",
+      "reason": "Расход на рекламу 3 000 ₽ при выручке 13 800 ₽ (порог 15%).",
+      "recommended_action": "Снизить ставки на 20–30%, отключить неконвертящие ключи и проверить цену/карточку."
+    },
+    {
+      "severity": "warning",
+      "code": "ORDERS_DROP",
+      "sku": "HOME-106",
+      "product_name": "Вакуумные пакеты для одежды (6 шт)",
+      "metric_label": "Заказы",
+      "metric_value": "16 (-44.8%)",
+      "reason": "Падение относительно среднего за пред. дни (29.0 зак./день → 16).",
+      "recommended_action": "Проверить позицию в выдаче, цену конкурентов, отзывы за последние 48 ч и остатки по складам."
+    }
+  ],
+  "sku_metrics": [
+    {
+      "sku": "HOME-101",
+      "product_name": "Органайзер для кухни (3 секции)",
+      "latest_date": "2026-12-27",
+      "orders": 19,
+      "revenue": 22800.0,
+      "ad_spend": 2000.0,
+      "stock": 224,
+      "drr_pct": 8.8,
+      "avg_daily_orders": 18.0,
+      "days_of_stock": 12.4,
+      "orders_change_pct": 8.6
+    },
+    {
+      "sku": "HOME-102",
+      "product_name": "Набор контейнеров для хранения (5 шт)",
+      "latest_date": "2026-12-27",
+      "orders": 26,
+      "revenue": 39000.0,
+      "ad_spend": 3400.0,
+      "stock": 40,
+      "drr_pct": 8.7,
+      "avg_daily_orders": 25.0,
+      "days_of_stock": 1.6,
+      "orders_change_pct": 6.1
+    },
+    {
+      "sku": "HOME-103",
+      "product_name": "Силиконовый коврик для выпечки",
+      "latest_date": "2026-12-27",
+      "orders": 18,
+      "revenue": 12600.0,
+      "ad_spend": 3900.0,
+      "stock": 173,
+      "drr_pct": 31.0,
+      "avg_daily_orders": 19.0,
+      "days_of_stock": 9.1,
+      "orders_change_pct": -7.7
+    },
+    {
+      "sku": "HOME-104",
+      "product_name": "Сушилка для посуды складная",
+      "latest_date": "2026-12-27",
+      "orders": 9,
+      "revenue": 13500.0,
+      "ad_spend": 1700.0,
+      "stock": 230,
+      "drr_pct": 12.6,
+      "avg_daily_orders": 17.3,
+      "days_of_stock": 13.3,
+      "orders_change_pct": -58.1
+    },
+    {
+      "sku": "HOME-105",
+      "product_name": "Щётка для уборки с длинной ручкой",
+      "latest_date": "2026-12-27",
+      "orders": 15,
+      "revenue": 13500.0,
+      "ad_spend": 1150.0,
+      "stock": 189,
+      "drr_pct": 8.5,
+      "avg_daily_orders": 15.3,
+      "days_of_stock": 12.3,
+      "orders_change_pct": -3.2
+    },
+    {
+      "sku": "HOME-106",
+      "product_name": "Вакуумные пакеты для одежды (6 шт)",
+      "latest_date": "2026-12-27",
+      "orders": 16,
+      "revenue": 14400.0,
+      "ad_spend": 5100.0,
+      "stock": 216,
+      "drr_pct": 35.4,
+      "avg_daily_orders": 24.7,
+      "days_of_stock": 8.8,
+      "orders_change_pct": -44.8
+    },
+    {
+      "sku": "HOME-107",
+      "product_name": "Диспенсер для жидкого мыла",
+      "latest_date": "2026-12-27",
+      "orders": 14,
+      "revenue": 12600.0,
+      "ad_spend": 900.0,
+      "stock": 13,
+      "drr_pct": 7.1,
+      "avg_daily_orders": 14.3,
+      "days_of_stock": 0.9,
+      "orders_change_pct": -3.4
+    },
+    {
+      "sku": "HOME-108",
+      "product_name": "Швабра с распылителем",
+      "latest_date": "2026-12-27",
+      "orders": 12,
+      "revenue": 24000.0,
+      "ad_spend": 2150.0,
+      "stock": 162,
+      "drr_pct": 9.0,
+      "avg_daily_orders": 11.7,
+      "days_of_stock": 13.9,
+      "orders_change_pct": 4.3
+    },
+    {
+      "sku": "HOME-109",
+      "product_name": "Подставка для специй вращающаяся",
+      "latest_date": "2026-12-27",
+      "orders": 10,
+      "revenue": 11000.0,
+      "ad_spend": 820.0,
+      "stock": 124,
+      "drr_pct": 7.5,
+      "avg_daily_orders": 10.3,
+      "days_of_stock": 12.0,
+      "orders_change_pct": -4.8
+    },
+    {
+      "sku": "HOME-110",
+      "product_name": "Корзина для белья складная",
+      "latest_date": "2026-12-27",
+      "orders": 7,
+      "revenue": 12600.0,
+      "ad_spend": 1400.0,
+      "stock": 198,
+      "drr_pct": 11.1,
+      "avg_daily_orders": 12.7,
+      "days_of_stock": 15.6,
+      "orders_change_pct": -54.8
+    },
+    {
+      "sku": "HOME-111",
+      "product_name": "Чехол для гладильной доски",
+      "latest_date": "2026-12-27",
+      "orders": 8,
+      "revenue": 7200.0,
+      "ad_spend": 520.0,
+      "stock": 111,
+      "drr_pct": 7.2,
+      "avg_daily_orders": 8.3,
+      "days_of_stock": 13.3,
+      "orders_change_pct": -5.9
+    },
+    {
+      "sku": "HOME-112",
+      "product_name": "Крючки настенные самоклеящиеся (10 шт)",
+      "latest_date": "2026-12-27",
+      "orders": 23,
+      "revenue": 13800.0,
+      "ad_spend": 3000.0,
+      "stock": 275,
+      "drr_pct": 21.7,
+      "avg_daily_orders": 23.0,
+      "days_of_stock": 12.0,
+      "orders_change_pct": 0.0
+    }
+  ],
+  "digest_mode": "deterministic_fallback"
+}
